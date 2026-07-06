@@ -1,0 +1,7 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="750" fill="#08111d"/>
+<path d="M220 610V235L600 90L980 235V610H220Z" fill="#111827" stroke="#38bdf8" stroke-width="4"/>
+<path d="M335 610V305H865V610" fill="#172554" opacity=".72"/>
+<g fill="#93c5fd"><rect x="385" y="345" width="95" height="80" rx="8"/><rect x="552" y="345" width="95" height="80" rx="8"/><rect x="720" y="345" width="95" height="80" rx="8"/><rect x="385" y="470" width="95" height="80" rx="8"/><rect x="552" y="470" width="95" height="80" rx="8"/><rect x="720" y="470" width="95" height="80" rx="8"/></g>
+<text x="235" y="690" fill="#f8fafc" font-family="Arial" font-size="58" font-weight="800">Hostel Management System</text>
+</svg>

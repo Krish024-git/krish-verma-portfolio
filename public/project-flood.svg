@@ -1,0 +1,12 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="750" fill="#07111f"/>
+<path d="M0 520C180 430 300 580 480 500C650 425 830 475 1200 390V750H0V520Z" fill="#0ea5e9" opacity=".33"/>
+<path d="M0 600C205 515 330 650 500 590C680 525 850 585 1200 500V750H0V600Z" fill="#6366f1" opacity=".32"/>
+<circle cx="885" cy="185" r="88" fill="#22d3ee" opacity=".18"/>
+<rect x="130" y="132" width="410" height="268" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+<path d="M177 310L255 245L318 285L414 185L500 255" stroke="#38bdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="710" y="245" width="112" height="240" rx="16" fill="#111827" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="766" cy="304" r="24" fill="#38bdf8"/>
+<path d="M766 348V445" stroke="#a78bfa" stroke-width="14" stroke-linecap="round"/>
+<text x="130" y="605" fill="#e5e7eb" font-family="Arial" font-size="62" font-weight="800">FloodSentinelAI</text>
+</svg>
