@@ -14,9 +14,10 @@ async function safe<T>(query: () => Promise<T>, fallback: T): Promise<T> {
     const data = await query();
     if (Array.isArray(data) && data.length === 0) return hasMongo ? data : fallback;
     return toPlain(data || fallback);
-  } catch {
+  } catch (error) {
     if (hasMongo || process.env.NODE_ENV === "production") {
-      throw new Error("Unable to read portfolio data from MongoDB.");
+      const reason = error instanceof Error ? error.message : "Unknown MongoDB error";
+      throw new Error(`Unable to read portfolio data from MongoDB. ${reason}`);
     }
     return toPlain(fallback);
   }
